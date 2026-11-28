@@ -81,7 +81,7 @@ def create_order(request):
 def send_order_confirmation_email(request, message):
     sender = "udonik0604@mail.ru"
     user_email = request.user.email
-    password = ("aeqJfZNkQs9QGWE5dtpx")
+    password = ("")
     email_message = f"Subject: Вы оформили заказ со следующим содержимым: \n\n{message}".encode("utf-8")
     server = smtplib.SMTP("smtp.mail.ru", 587)
     server.starttls()
